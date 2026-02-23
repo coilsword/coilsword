@@ -12,8 +12,9 @@
 </p>
 
 
-<img align="left" width="350" height="280" alt="image" src="https://static.wikitide.net/projectsekaiwiki/4/4a/Tsukasa_44_trained_event_cutout.png" /> hi im a minor and uhhhmm i like to play and draw <img align="right" width="350" height="280" alt="image" src="https://github.com/user-attachments/assets/d6b3346c-352c-436a-b16e-5be499a946a0" />
-
+<img align="left" width="350" height="280" alt="image" src="https://static.wikitide.net/projectsekaiwiki/4/4a/Tsukasa_44_trained_event_cutout.png" /> <img align="right" width="350" height="280" alt="image" src="https://github.com/user-attachments/assets/d6b3346c-352c-436a-b16e-5be499a946a0" />
+hi my name is geo and i like to play and draw <br/>
+im a minorr
 
 <br/> <br/> <br/>
 <br/> <br/> <br/> <br/>
