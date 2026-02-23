@@ -10,10 +10,10 @@
 </p>
 
 
-<img align="left" width="300" height="230" alt="image" src="https://static.wikitide.net/projectsekaiwiki/4/4a/Tsukasa_44_trained_event_cutout.png" /> <img align="right" width="300" height="230" alt="image" src="https://github.com/user-attachments/assets/d6b3346c-352c-436a-b16e-5be499a946a0" />
+<img align="left" width="350" height="280" alt="image" src="https://static.wikitide.net/projectsekaiwiki/4/4a/Tsukasa_44_trained_event_cutout.png" /> <img align="right" width="350" height="280" alt="image" src="https://github.com/user-attachments/assets/d6b3346c-352c-436a-b16e-5be499a946a0" />
 
 <table><tr><td><p align="justify">
-  noo mama i like girls
+  nooo mama i like girls
 </p>
 </td></tr></table></p>
 
