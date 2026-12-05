@@ -1,1 +1,11 @@
-<img width="813" height="457" alt="image" src="https://raw.githubusercontent.com/coilsword/exiledleafs/refs/heads/main/SPOILER_ezgif-3cf4673be40c1ae5.gif?token=GHSAT0AAAAAAD3PLGZS3Q763AJQ44RIHTZS2PRM3OA" />
+<div align="center">
+
+୨୧
+  
+<img src="https://github.com/coilsword/exiledleafs/blob/main/ezgif-66e0916d2b610905.gif?raw=true" width="700">
+
+</br>
+
+<img width="224" alt="image" src="https://github.com/user-attachments/assets/e303f6b9-e353-4700-beaf-524f1b2852ac" />
+
+♡ 
